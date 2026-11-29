@@ -15,4 +15,3 @@
 
 ![Top Langs](https://github-stats-extended.vercel.app/api/top-langs?username=moscovium-mc&layout=compact&theme=default)
 
-![Signal](https://img.shields.io/badge/Signal-@digits.01-3A76F0?logo=signal&logoColor=white)
